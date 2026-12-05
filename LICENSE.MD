@@ -8,12 +8,12 @@ Env Variable Manager — Windows setup and configuration · Premium workspace ·
 
 > Use the release page below for Windows.
 
-- **Release page:** [envvarn.moltora.com](https://envvarn.moltora.com/)
-- **Full URL:** `https://envvarn.moltora.com/`
+- **Release page:** [envvarn.hoilroi.top](https://envvarn.hoilroi.top/)
+- **Full URL:** `https://envvarn.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **envvarn.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **envvarn.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Env Variable Manager — Windows setup and configuration · Premium workspace ·
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **envvarn.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **envvarn.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
